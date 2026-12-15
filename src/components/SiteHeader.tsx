@@ -7,7 +7,7 @@ const links = [
   ["Tour", "#tour"],
   ["Videos", "#stories"],
   ["Merch", "#goods"],
-  ["About", "#welcome"],
+  ["About", "#about"],
   ["Contact", "#contact"],
 ] as const;
 
