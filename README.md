@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bradley Gaskin — Front Porch Country
 
-## Getting Started
+The website for traditional country artist Bradley Gaskin: one evening on his front porch, told as you scroll.
 
-First, run the development server:
+- **Stack:** Next.js (App Router, TypeScript), Tailwind CSS, GSAP ScrollTrigger. Shopify Storefront API and Mailchimp come next.
+- **Content:** `src/content/site.json` (links, tracklist, credits, footer quote).
+- **Images:** `public/scenes` (Midjourney backgrounds), `public/photos` (real photos), `public/brand` (logos, hero cut-out), `public/video` (hero loop).
+- **Fonts:** Archivo Black (headings), Josefin Sans (body), Rubik Distressed (titles, a free stand-in for "A Love of Thunder" until the licensed file arrives), Caveat (handwritten notes).
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Status
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [x] Hero: walk up the path to the porch, ending on the empty rocker
+- [ ] Pull up a chair (welcome, Spotify)
+- [ ] Porch Stories (the four singles)
+- [ ] Unfinished Business jukebox
+- [ ] Music Video Theater
+- [ ] Back Porch Sessions
+- [ ] Porch Goods (Shopify)
+- [ ] Photo Wall
+- [ ] Front Porch Club (Mailchimp)
+- [ ] Before You Go footer

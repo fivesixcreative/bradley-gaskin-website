@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-cream: #F6F1E7;
+  --color-tobacco: #6A4A2D;
+  --color-barn: #8B6D50;
+  --color-rust: #B45A36;
+  --color-forest: #3F4F3A;
+  --color-gold: #D8A85A;
+  --color-ink: #2b1d10;
+  --color-night: #120d09;
+  --font-sans: var(--font-josefin), system-ui, sans-serif;
+  --font-heading: var(--font-archivo), Impact, sans-serif;
+  --font-title: var(--font-rubik-distressed), var(--font-archivo), Impact, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html { scroll-behavior: smooth; }
+body { background: var(--color-night); color: var(--color-cream); overflow-x: clip; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* A box with the scene image's aspect ratio that always covers the viewport,
+   so anything placed on it in % stays pinned to the same spot in the picture. */
+.cover-stage {
+  position: absolute; left: 50%; top: 50%;
+  width: max(100vw, calc(100svh * var(--ar)));
+  height: max(100svh, calc(100vw / var(--ar)));
+  translate: -50% -50%;
 }

@@ -1,0 +1,35 @@
+{
+  "footerQuote": "Welcome to the country… a front porch built on country soul for all y'all's country music lovin' hearts!",
+  "links": {
+    "spotify": "https://open.spotify.com/artist/4Lio9fL8lH7zUCcwXlSFsm",
+    "appleMusic": "https://music.apple.com/us/artist/bradley-gaskin/426319655",
+    "pandora": "https://www.pandora.com/artist/bradley-gaskin/AR7mtn9cxtfX3gc",
+    "youtube": "https://www.youtube.com/@bradleygaskinmusic",
+    "tiktok": "https://www.tiktok.com/@bradleygaskinmusic",
+    "instagram": "https://www.instagram.com/bradleygaskinmusic",
+    "facebook": "https://www.facebook.com/thebradleygaskin"
+  },
+  "album": {
+    "title": "Unfinished Business",
+    "listenUrl": "https://ffm.to/bgunfinishedbusiness",
+    "tracks": [
+      {"code": "A1", "title": "Accidentally Drunk", "lyric": null, "story": null},
+      {"code": "A2", "title": "Bout Damn Did", "lyric": null, "story": null},
+      {"code": "A3", "title": "My Side Of Town", "lyric": null, "story": null},
+      {"code": "A4", "title": "Bad Day to Be A Beer", "lyric": null, "story": null},
+      {"code": "A5", "title": "Country Ain't Cool", "lyric": null, "story": null},
+      {"code": "B1", "title": "Stronger Than You Think", "lyric": null, "story": null},
+      {"code": "B2", "title": "Cry Me A River", "lyric": null, "story": null},
+      {"code": "B3", "title": "Pray For God", "lyric": null, "story": null},
+      {"code": "B4", "title": "Bumpin' Buckles", "lyric": null, "story": null},
+      {"code": "B5", "title": "Without Her", "lyric": null, "story": null}
+    ]
+  },
+  "singles": [
+    {"title": "Alabama Rain", "writers": ["Bradley Gaskin", "Robert Keith Stegall", "Michael White"], "producer": "Keith Stegall"},
+    {"title": "Lessons From A Loser", "writers": ["Bradley Gaskin", "Nathan Belt"], "producer": "Keith Stegall"},
+    {"title": "Dyin' Proof", "writers": ["Bradley Gaskin", "Keith Stegall"], "producer": "Keith Stegall"},
+    {"title": "Burn It Down", "writers": ["Bradley Gaskin", "Frank Myers", "Eddy Raven"], "producer": "Keith Stegall"}
+  ],
+  "footer": "© 2026, Bradley Gaskin | 30A Life Music"
+}
