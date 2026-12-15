@@ -60,8 +60,8 @@ export default function Hero() {
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/40 via-transparent via-45% to-black/75" />
 
         <div className="hero-copy absolute inset-x-0 bottom-[6svh] px-6 text-center">
-          <h1 className=" font-title text-[clamp(2.2rem,6vw,4.6rem)] leading-none text-cream drop-shadow-[0_3px_12px_rgba(0,0,0,.6)]">
-            Bradley Gaskin
+          <h1>
+            <Image src="/brand/bradley-gaskin-logo-02.png" alt="Bradley Gaskin" width={3762} height={1379} preload className="mx-auto h-auto w-[min(80vw,560px)] drop-shadow-[0_3px_14px_rgba(0,0,0,.6)]" />
           </h1>
           <div className="pointer-events-auto mt-6 flex flex-wrap justify-center gap-3">
             <a href="#welcome" className="rounded-full bg-gold px-6 py-3 font-semibold text-ink">Listen Now</a>
