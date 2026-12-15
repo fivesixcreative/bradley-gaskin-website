@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import SiteHeader from "@/components/SiteHeader";
 import Listen from "@/components/Listen";
 import Merch from "@/components/merch/Merch";
+import Tour from "@/components/Tour";
 import { CartProvider } from "@/components/merch/CartProvider";
 import CartDrawer from "@/components/merch/CartDrawer";
 import { site } from "@/content/site";
@@ -23,6 +24,7 @@ export default function Home() {
       <SiteHeader />
       <Hero />
       <Listen />
+      <Tour />
       <Merch />
       {upcoming.map(([id, title]) => (
         <section key={id} id={id} className="flex min-h-[60svh] items-center justify-center border-t border-white/10 px-6">
