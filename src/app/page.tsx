@@ -3,13 +3,13 @@ import SiteHeader from "@/components/SiteHeader";
 import Listen from "@/components/Listen";
 import Merch from "@/components/merch/Merch";
 import Tour from "@/components/Tour";
+import Singles from "@/components/Singles";
 import { CartProvider } from "@/components/merch/CartProvider";
 import CartDrawer from "@/components/merch/CartDrawer";
 import { site } from "@/content/site";
 
 // Sections from the storyboard, in order. Each placeholder gets replaced as it is built.
 const upcoming = [
-  ["stories", "Porch Stories"],
   ["album", "Unfinished Business"],
   ["theater", "Music Video Theater"],
   ["sessions", "Back Porch Sessions"],
@@ -24,6 +24,7 @@ export default function Home() {
       <SiteHeader />
       <Hero />
       <Listen />
+      <Singles />
       <Tour />
       <Merch />
       {upcoming.map(([id, title]) => (

@@ -86,7 +86,11 @@
         "Robert Keith Stegall",
         "Michael White"
       ],
-      "producer": "Keith Stegall"
+      "producer": "Keith Stegall",
+      "description": "Alabama Rain is a pure, jukebox‑ready country heartbreaker with the kind you’d hear pouring out of a neon bar at midnight. With warm fiddle, crying steel guitar, and a classic two‑step groove, the track channels the golden era of country while still feeling fresh and emotionally immediate.",
+      "listenUrl": "https://ffm.to/alabamarain",
+      "youtubeId": "mjklzmCpDzI",
+      "cover": "/photos/alabama-rain--alabamarain-bradleygaskin.webp"
     },
     {
       "title": "Lessons From A Loser",
@@ -94,7 +98,11 @@
         "Bradley Gaskin",
         "Nathan Belt"
       ],
-      "producer": "Keith Stegall"
+      "producer": "Keith Stegall",
+      "description": "Lessons From A Loser is about all the ways people can get themselves into situations they never meant to be in.",
+      "listenUrl": "https://ffm.to/lessonsfromaloser",
+      "youtubeId": "VEvNOYpZ0y0",
+      "cover": "/photos/lessons-from-a-loser--lessons-from-a-loser-singlecover.webp"
     },
     {
       "title": "Dyin' Proof",
@@ -102,7 +110,11 @@
         "Bradley Gaskin",
         "Keith Stegall"
       ],
-      "producer": "Keith Stegall"
+      "producer": "Keith Stegall",
+      "description": "Dyin’ Proof sinks into a classic, Whitley‑leaning sadness with a slow steel, soft fiddle, and a broken‑in vocal that feels pulled straight from the late‑night corner of a dim bar.",
+      "listenUrl": "https://ffm.to/dyinproof",
+      "youtubeId": "Mfouvmj0YII",
+      "cover": "/photos/dyin-proof--dyinproof.webp"
     },
     {
       "title": "Burn It Down",
@@ -111,7 +123,11 @@
         "Frank Myers",
         "Eddy Raven"
       ],
-      "producer": "Keith Stegall"
+      "producer": "Keith Stegall",
+      "description": "“Burn It Down” tells the story of a man haunted by the memories of his one true love, as illustrated by the lines “I’m not gonna sleep tonight with the memories in this house/So tonight, I’m gonna burn it down” leading into the singalong chorus.",
+      "listenUrl": "https://ffm.to/burnitdownbg",
+      "youtubeId": "Av-CLnuJkPg",
+      "cover": "/photos/burn-it-down--burnitdownsinglecover.webp"
     }
   ],
   "footer": "© 2026, Bradley Gaskin | 30A Life Music",
