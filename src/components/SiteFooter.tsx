@@ -16,8 +16,7 @@ const follow = [
 export default function SiteFooter() {
   return (
     <footer id="contact" className="scroll-mt-20 border-t border-white/10 bg-night px-6 py-20 text-center">
-      <h2 className="font-title text-5xl md:text-6xl">Before You Go...</h2>
-      <blockquote className="mx-auto mt-5 max-w-2xl text-xl italic text-cream/90">&ldquo;{site.footerQuote}&rdquo;</blockquote>
+      <blockquote className="mx-auto max-w-2xl text-xl italic text-cream/90">&ldquo;{site.footerQuote}&rdquo;</blockquote>
       <div className="mx-auto mt-12 flex max-w-3xl flex-col justify-center gap-8 sm:flex-row sm:gap-20">
         {[["Listen", listen], ["Follow", follow]].map(([label, links]) => (
           <div key={label as string}>
