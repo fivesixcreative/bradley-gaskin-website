@@ -138,5 +138,11 @@
     "heading": "A B O U T",
     "bio": "Bradley Gaskin owes a big thank you to his grandpa who first introduced him to the voice and music of George Jones. He didn’t know what those songs meant yet, but the music grabbed a hold and made him do a deep dive into the melodies and lyrics that stirred the same feelings he’d had listening to his grandfather’s music choices. Following his solo-written Top 40 breakthrough with “Mr. Bartender,” a label shakeup brought him back home to Duck Springs, AL where he embraced honest work — hanging drywall, working in a sawmill, and serving as a janitor at his daughter’s elementary school. Today, he steps into a new chapter as the flagship artist for 30A Life Records with music produced by the legend, Keith Stegall. In fact, Stegall says, “Singers are a dime a dozen, but exceptional artists like Bradley are true music makers.” With that endorsement and to continue carrying a torch for country music."
   },
-  "labelUrl": "https://30alifemusic.com/"
+  "labelUrl": "https://30alifemusic.com/",
+  "newsletter": {
+    "heading": "Join the Newsletter",
+    "text": "Sign on down there and you'll get the first to listen at every song I cut loose.",
+    "button": "Save Me A Seat",
+    "disclaimer": "You are signing up to receive communication from the Bradley Gaskin via email and can unsubscribe at any time."
+  }
 }

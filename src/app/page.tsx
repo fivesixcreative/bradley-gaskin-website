@@ -5,6 +5,7 @@ import Singles from "@/components/Singles";
 import Tour from "@/components/Tour";
 import Merch from "@/components/merch/Merch";
 import About from "@/components/About";
+import Newsletter from "@/components/Newsletter";
 import SiteFooter from "@/components/SiteFooter";
 import { CartProvider } from "@/components/merch/CartProvider";
 import CartDrawer from "@/components/merch/CartDrawer";
@@ -17,6 +18,7 @@ export default function Home() {
         <Hero />
         <Listen />
         <Singles />
+        <Newsletter />
         <Tour />
         <Merch />
         <About />
