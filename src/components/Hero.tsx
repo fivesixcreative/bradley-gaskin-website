@@ -5,13 +5,12 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { site } from "@/content/site";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-// Where Bradley stands in each scene, in % of the image (measured from the storyboard).
-const DESKTOP = { ar: 2880 / 1614, left: 44, bottom: 41.4, width: 8.6, origin: "48% 66%" };
-const PHONE = { ar: 900 / 1600, left: 25.5, bottom: 41.4, width: 27, origin: "40% 66%" };
+// Each scene zooms toward the porch steps.
+const DESKTOP = { ar: 2880 / 1614, origin: "48% 66%" };
+const PHONE = { ar: 900 / 1600, origin: "40% 66%" };
 
 function Scene({ cfg, src, video, className }: { cfg: typeof DESKTOP; src: string; video?: boolean; className: string }) {
   return (
@@ -26,13 +25,6 @@ function Scene({ cfg, src, video, className }: { cfg: typeof DESKTOP; src: strin
             autoPlay muted loop playsInline aria-hidden="true"
           />
         )}
-        <Image
-          src="/brand/bradley-hero-cutout.png"
-          alt="Bradley Gaskin standing at the top of the porch steps"
-          width={701} height={1069}
-          className="hero-figure absolute h-auto [filter:sepia(.25)_brightness(.92)]"
-          style={{ left: `${cfg.left}%`, bottom: `${cfg.bottom}%`, width: `${cfg.width}%` }}
-        />
       </div>
     </div>
   );
@@ -49,42 +41,49 @@ export default function Hero() {
       });
       tl.to(".hero-copy", { autoAlpha: 0, y: -40, duration: 0.25 }, 0)
         .to(".walk-stage", { scale: 3.4, ease: "power1.in", duration: 0.75 }, 0)
-        .to(".hero-figure", { autoAlpha: 0, duration: 0.2 }, 0.2)
         // The loop is only 832px wide, so hand over to the sharp 4K still before zooming in.
         .to(".walk-stage video", { autoAlpha: 0, duration: 0.12 }, 0)
-        .fromTo(".rocker", { autoAlpha: 0, scale: 1.12 }, { autoAlpha: 1, scale: 1, duration: 0.3 }, 0.6)
-        .fromTo(".rocker-copy", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.2 }, 0.8);
+        .fromTo(".rocker", { autoAlpha: 0, scale: 1.12 }, { autoAlpha: 1, scale: 1, duration: 0.25 }, 0.55)
+        .to(".rocker", { scale: 1.25, duration: 0.25 }, 0.8)
+        // Through the screen door: Bradley, for real, playing in the lamplight.
+        .fromTo(".inside", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.18 }, 0.95)
+        .fromTo(".inside-copy", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.15 }, 1.08)
+        .to({}, { duration: 0.15 });
     });
   }, { scope: root });
 
   return (
-    <section ref={root} id="top" className="relative h-[320svh] motion-reduce:h-svh" aria-label="Welcome to the front porch">
+    <section ref={root} id="top" className="relative h-[420svh] motion-reduce:h-svh" aria-label="Bradley Gaskin">
       <div className="sticky top-0 h-svh overflow-hidden">
         <Scene cfg={DESKTOP} src="/scenes/hero-farmhouse.webp" video className="hidden md:block" />
         <Scene cfg={PHONE} src="/scenes/hero-farmhouse-phone.webp" className="md:hidden" />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/40 via-transparent via-45% to-black/75" />
 
-        <Image src="/brand/bradley-gaskin-logo-02.png" alt="Bradley Gaskin" width={3762} height={1379} preload className="hero-copy absolute left-1/2 top-[4svh] h-auto w-[min(56vw,300px)] -translate-x-1/2 drop-shadow-lg" />
         <div className="hero-copy absolute inset-x-0 bottom-[6svh] px-6 text-center">
           <h1 className=" font-title text-[clamp(2.2rem,6vw,4.6rem)] leading-none text-cream drop-shadow-[0_3px_12px_rgba(0,0,0,.6)]">
-            Front Porch Country
+            Bradley Gaskin
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-lg text-cream/90 drop-shadow">
-            For folks who still love a good story.
+            The new album <em>Unfinished Business</em>, out now.
           </p>
           <div className="pointer-events-auto mt-6 flex flex-wrap justify-center gap-3">
-            <a href={site.album.listenUrl} className="rounded-full bg-gold px-6 py-3 font-semibold text-ink">Listen Now</a>
-            <a href="#welcome" className="rounded-full border border-cream/80 px-6 py-3 font-semibold text-cream">Pull Up A Chair</a>
+            <a href="#welcome" className="rounded-full bg-gold px-6 py-3 font-semibold text-ink">Listen Now</a>
+            <a href="#theater" className="rounded-full border border-cream/80 px-6 py-3 font-semibold text-cream">Watch The Videos</a>
           </div>
           <p className="mt-6 font-hand text-2xl text-cream/80 motion-reduce:hidden">Scroll to walk up the path</p>
         </div>
 
         <div className="rocker invisible absolute inset-0 motion-reduce:hidden">
           <Image src="/scenes/porch-rocker.webp" alt="An empty rocking chair on the porch, waiting for you" fill sizes="100vw" className="object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-          <div className="rocker-copy absolute inset-x-0 bottom-[12svh] px-6 text-center">
-            <p className="font-hand text-3xl text-gold">This one&apos;s yours.</p>
-            <a href="#welcome" className="mt-4 inline-block rounded-full bg-gold px-6 py-3 font-semibold text-ink">Pull up a chair</a>
+        </div>
+
+        <div className="inside invisible absolute inset-0 motion-reduce:hidden">
+          <Image src="/photos/burn-it-down--holy7767.webp" alt="Bradley Gaskin playing guitar in a lamp-lit room" fill sizes="100vw" className="hidden object-cover md:block" />
+          <Image src="/photos/burn-it-down--holy7805.webp" alt="Bradley Gaskin playing guitar beside a lamp" fill sizes="100vw" className="object-cover md:hidden" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/30" />
+          <div className="inside-copy absolute inset-x-0 bottom-[10svh] px-6 text-center">
+            <p className="font-hand text-3xl text-gold">Come on in. Pull up a chair.</p>
+            <a href="#welcome" className="mt-4 inline-block rounded-full bg-gold px-6 py-3 font-semibold text-ink">Have a listen</a>
           </div>
         </div>
       </div>

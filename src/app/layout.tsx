@@ -9,9 +9,9 @@ const rubik = Rubik_Distressed({ weight: "400", subsets: ["latin"], variable: "-
 const caveat = Caveat({ subsets: ["latin"], variable: "--font-caveat" });
 
 export const metadata: Metadata = {
-  title: "Bradley Gaskin | Front Porch Country",
+  title: "Bradley Gaskin | Official Website",
   description:
-    "Traditional country music from Bradley Gaskin. Pull up a chair on the front porch: new music, videos, stories and merch.",
+    "The official website of country artist Bradley Gaskin: the new album Unfinished Business, music videos, stories behind the songs, and merch.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

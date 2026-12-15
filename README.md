@@ -1,6 +1,6 @@
-# Bradley Gaskin — Front Porch Country
+# Bradley Gaskin — Official Website
 
-The website for traditional country artist Bradley Gaskin: one evening on his front porch, told as you scroll.
+The official website for country artist Bradley Gaskin. The scroll walks you up to his porch and inside, where he is playing.
 
 - **Stack:** Next.js (App Router, TypeScript), Tailwind CSS, GSAP ScrollTrigger. Shopify Storefront API and Mailchimp come next.
 - **Content:** `src/content/site.json` (links, tracklist, credits, footer quote).
@@ -18,7 +18,8 @@ Open http://localhost:3000.
 
 ## Status
 
-- [x] Hero: walk up the path to the porch, ending on the empty rocker
+- [x] Hero: walk up the path to the porch and through the screen door to Bradley playing (real photo)
+- [x] Header bar matching his current site
 - [ ] Pull up a chair (welcome, Spotify)
 - [ ] Porch Stories (the four singles)
 - [ ] Unfinished Business jukebox
