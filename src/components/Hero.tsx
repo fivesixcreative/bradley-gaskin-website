@@ -74,8 +74,7 @@ export default function Hero() {
         </div>
 
         <div className="inside invisible absolute inset-0 motion-reduce:hidden">
-          <Image src="/photos/burn-it-down--holy7767.webp" alt="Bradley Gaskin playing guitar in a lamp-lit room" fill sizes="100vw" className="hidden object-cover md:block" />
-          <Image src="/photos/burn-it-down--holy7805.webp" alt="Bradley Gaskin playing guitar beside a lamp" fill sizes="100vw" className="object-cover md:hidden" />
+          <Image src="/photos/holy6276.webp" alt="Bradley Gaskin playing guitar in a lamp-lit room" fill sizes="100vw" className="object-cover object-[55%_50%]" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/30" />
           <div className="inside-copy absolute inset-x-0 bottom-[10svh] px-6 text-center">
             <a href="#welcome" className="inline-block rounded-full bg-gold px-6 py-3 font-semibold text-ink">Listen Now</a>
