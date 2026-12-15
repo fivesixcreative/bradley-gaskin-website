@@ -1,6 +1,9 @@
 import Hero from "@/components/Hero";
 import SiteHeader from "@/components/SiteHeader";
 import Listen from "@/components/Listen";
+import Merch from "@/components/merch/Merch";
+import { CartProvider } from "@/components/merch/CartProvider";
+import CartDrawer from "@/components/merch/CartDrawer";
 import { site } from "@/content/site";
 
 // Sections from the storyboard, in order. Each placeholder gets replaced as it is built.
@@ -9,17 +12,18 @@ const upcoming = [
   ["album", "Unfinished Business"],
   ["theater", "Music Video Theater"],
   ["sessions", "Back Porch Sessions"],
-  ["goods", "Porch Goods"],
   ["photos", "Photo Wall"],
   ["club", "Join The Front Porch Club"],
 ] as const;
 
 export default function Home() {
   return (
+    <CartProvider>
     <main>
       <SiteHeader />
       <Hero />
       <Listen />
+      <Merch />
       {upcoming.map(([id, title]) => (
         <section key={id} id={id} className="flex min-h-[60svh] items-center justify-center border-t border-white/10 px-6">
           <h2 className="font-title text-5xl text-cream/70">{title}</h2>
@@ -32,5 +36,7 @@ export default function Home() {
         <p className="mt-2 text-sm text-cream/60">{site.footer}</p>
       </footer>
     </main>
+    <CartDrawer />
+    </CartProvider>
   );
 }

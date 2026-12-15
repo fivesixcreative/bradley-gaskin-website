@@ -1,4 +1,5 @@
 import Image from "next/image";
+import CartButton from "./merch/CartButton";
 
 const links = [
   ["Music", "#welcome"],
@@ -22,7 +23,7 @@ export default function SiteHeader() {
             <li key={label}><a href={href} className="underline-offset-8 hover:text-cream hover:underline">{label}</a></li>
           ))}
         </ul>
-        <a href="#goods" className="ml-auto text-sm tracking-[0.08em] text-cream/85 hover:text-cream" aria-label="Cart">Cart (0)</a>
+        <CartButton />
       </nav>
     </header>
   );
