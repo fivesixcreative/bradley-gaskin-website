@@ -63,14 +63,10 @@ export default function Hero() {
           <h1 className=" font-title text-[clamp(2.2rem,6vw,4.6rem)] leading-none text-cream drop-shadow-[0_3px_12px_rgba(0,0,0,.6)]">
             Bradley Gaskin
           </h1>
-          <p className="mx-auto mt-3 max-w-xl text-lg text-cream/90 drop-shadow">
-            The new album <em>Unfinished Business</em>, out now.
-          </p>
           <div className="pointer-events-auto mt-6 flex flex-wrap justify-center gap-3">
             <a href="#welcome" className="rounded-full bg-gold px-6 py-3 font-semibold text-ink">Listen Now</a>
-            <a href="#theater" className="rounded-full border border-cream/80 px-6 py-3 font-semibold text-cream">Watch The Videos</a>
+            <a href="#stories" className="rounded-full border border-cream/80 px-6 py-3 font-semibold text-cream">Pull Up A Chair</a>
           </div>
-          <p className="mt-6 font-hand text-2xl text-cream/80 motion-reduce:hidden">Scroll to walk up the path</p>
         </div>
 
         <div className="rocker invisible absolute inset-0 motion-reduce:hidden">
@@ -82,8 +78,7 @@ export default function Hero() {
           <Image src="/photos/burn-it-down--holy7805.webp" alt="Bradley Gaskin playing guitar beside a lamp" fill sizes="100vw" className="object-cover md:hidden" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/30" />
           <div className="inside-copy absolute inset-x-0 bottom-[10svh] px-6 text-center">
-            <p className="font-hand text-3xl text-gold">Come on in. Pull up a chair.</p>
-            <a href="#welcome" className="mt-4 inline-block rounded-full bg-gold px-6 py-3 font-semibold text-ink">Have a listen</a>
+            <a href="#welcome" className="inline-block rounded-full bg-gold px-6 py-3 font-semibold text-ink">Listen Now</a>
           </div>
         </div>
       </div>
