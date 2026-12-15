@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 export default function MobileMenu({ links }: { links: readonly (readonly [string, string])[] }) {
@@ -13,7 +14,7 @@ export default function MobileMenu({ links }: { links: readonly (readonly [strin
         <ul className="absolute inset-x-0 top-full border-t border-white/10 bg-black px-6 py-4">
           {links.map(([label, href]) => (
             <li key={label}>
-              <a href={href} onClick={() => setOpen(false)} className="block py-3 text-lg tracking-[0.06em] text-cream/90">{label}</a>
+              <Link href={href} onClick={() => setOpen(false)} className="block py-3 text-lg tracking-[0.06em] text-cream/90">{label}</Link>
             </li>
           ))}
         </ul>

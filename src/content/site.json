@@ -144,5 +144,16 @@
     "text": "Sign on down there and you'll get the first to listen at every song I cut loose.",
     "button": "Save Me A Seat",
     "disclaimer": "You are signing up to receive communication from the Bradley Gaskin via email and can unsubscribe at any time."
+  },
+  "contact": {
+    "heading": "Give me a holler",
+    "text": "Drop your info below in the form, and we will holler back as soon as we can.",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone number",
+      "comment": "Comment"
+    },
+    "button": "Send"
   }
 }
