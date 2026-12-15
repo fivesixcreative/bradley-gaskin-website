@@ -114,5 +114,8 @@
       "producer": "Keith Stegall"
     }
   ],
-  "footer": "© 2026, Bradley Gaskin | 30A Life Music"
+  "footer": "© 2026, Bradley Gaskin | 30A Life Music",
+  "shopify": {
+    "storeDomain": "bradleygaskin.myshopify.com"
+  }
 }
